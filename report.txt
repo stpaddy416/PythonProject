@@ -1,0 +1,3 @@
+Average salary: 90250
+Total Salary: 361000
+Top Paid Employee: Sam ($21)
